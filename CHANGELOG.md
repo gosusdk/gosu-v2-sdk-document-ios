@@ -1,5 +1,15 @@
 # iOS GosuSDK Changelog
 
+## [1.4.0] - 2026-08-04
+
+### ⚠️ Breaking Changes
+
+- **Scope Management**: Enable users to conveniently verify their information through a webview.
+- **Improved Error Messages**: Enhanced error messaging for better clarity and understanding.
+- **User-Friendly**: More intuitive and understandable error messages for end users.
+
+---
+
 ## [1.2.0] - 2026-03-20
 
 ### 🚀 New Features
