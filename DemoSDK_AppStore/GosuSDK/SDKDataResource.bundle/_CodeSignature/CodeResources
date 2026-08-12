@@ -30,7 +30,7 @@
 		</data>
 		<key>gamesdk_language.plist</key>
 		<data>
-		ftFPGxgdotU99QBdUwMln2RRXJY=
+		qF9nzsy7ucyPwJX3oQhZ3GXFm1I=
 		</data>
 		<key>google_logo.png</key>
 		<data>
@@ -39,6 +39,10 @@
 		<key>ic_back.png</key>
 		<data>
 		Zf1dB81lwTcoYMZ3Ax6M5g3Au6E=
+		</data>
+		<key>ic_back_black.png</key>
+		<data>
+		AcfrP0tbAenwC/GeKufsrg0Y/TQ=
 		</data>
 		<key>ic_close.png</key>
 		<data>
@@ -193,11 +197,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ftFPGxgdotU99QBdUwMln2RRXJY=
+			qF9nzsy7ucyPwJX3oQhZ3GXFm1I=
 			</data>
 			<key>hash2</key>
 			<data>
-			tDDCByr54OliF1qE1gOp8vY9sAD0n68V7m5clWVvHLU=
+			NYJ5b+JnaMW46PkKaNnvhHSaUp93+Tb5ag6Mx+7Yu/g=
 			</data>
 		</dict>
 		<key>google_logo.png</key>
@@ -220,6 +224,17 @@
 			<key>hash2</key>
 			<data>
 			3mAHkOknzcWo4Meo0cbtc1uwwbkK5agII1sK3UNQUxA=
+			</data>
+		</dict>
+		<key>ic_back_black.png</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			AcfrP0tbAenwC/GeKufsrg0Y/TQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			tHK1n6DbV/hYTEI8HysOb9mdLHyom0b+/bjQ7e15Mb0=
 			</data>
 		</dict>
 		<key>ic_close.png</key>

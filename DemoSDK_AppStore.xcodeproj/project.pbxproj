@@ -8,7 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		6213E4B42EB318EF0090228E /* SDKDataResource.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 6213E4B22EB318EF0090228E /* SDKDataResource.bundle */; };
-		62B145712FF6736D00856158 /* GosuSDK(1.3.0).xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 62B145702FF6736D00856158 /* GosuSDK(1.3.0).xcframework */; };
+		629B17A430208EFA00A384CA /* GosuSDK(1.4.0).xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 629B17A230208ED300A384CA /* GosuSDK(1.4.0).xcframework */; };
+		629B17A530208EFA00A384CA /* GosuSDK(1.4.0).xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 629B17A230208ED300A384CA /* GosuSDK(1.4.0).xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		8A5528C3211B324700F7E933 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8A5528C2211B324700F7E933 /* LaunchScreen.storyboard */; };
 		8A5528C5211B330000F7E933 /* ap_logo.png in Resources */ = {isa = PBXBuildFile; fileRef = 8A5528C4211B330000F7E933 /* ap_logo.png */; };
 		8A8334DD21006C00007200B0 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 8A8334DC21006C00007200B0 /* AppDelegate.m */; };
@@ -34,6 +35,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
+				629B17A530208EFA00A384CA /* GosuSDK(1.4.0).xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -42,7 +44,7 @@
 
 /* Begin PBXFileReference section */
 		6213E4B22EB318EF0090228E /* SDKDataResource.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = SDKDataResource.bundle; sourceTree = "<group>"; };
-		62B145702FF6736D00856158 /* GosuSDK(1.3.0).xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = "GosuSDK(1.3.0).xcframework"; sourceTree = "<group>"; };
+		629B17A230208ED300A384CA /* GosuSDK(1.4.0).xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = "GosuSDK(1.4.0).xcframework"; sourceTree = "<group>"; };
 		8A5528C2211B324700F7E933 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		8A5528C4211B330000F7E933 /* ap_logo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ap_logo.png; sourceTree = "<group>"; };
 		8A8334D821006C00007200B0 /* TienKiemMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TienKiemMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -72,146 +74,6 @@
 		6213E4602EB30D4D0090228E /* PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
 			attributesByRelativePath = {
-				extend_frameworks/FacebookSDKv17/FBAEMKit.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/FacebookSDKv17/FBSDKCoreKit.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/FacebookSDKv17/FBSDKCoreKit_Basics.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/FacebookSDKv17/FBSDKLoginKit.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseAnalytics/FBLPromises.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseAnalytics/FirebaseAnalytics.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseAnalytics/FirebaseCore.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseAnalytics/FirebaseCoreInternal.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseAnalytics/FirebaseInstallations.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseAnalytics/GoogleAppMeasurement.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseAnalytics/GoogleAppMeasurementIdentitySupport.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseAnalytics/GoogleUtilities.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseAnalytics/nanopb.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseCrashlytics.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseMessaging/FirebaseMessaging.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebaseMessaging/GoogleDataTransport.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseABTesting.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseCoreExtension.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebasePerformance/FirebasePerformance.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseRemoteConfig.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseRemoteConfigInterop.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseSessions.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseSharedSwift.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/FirebasePerformance/Promises.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/GoogleSignIn/AppAuth.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/GoogleSignIn/GTMAppAuth.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/GoogleSignIn/GTMSessionFetcher.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				extend_frameworks/Firebase/GoogleSignIn/GoogleSignIn.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				grpc_frameworks/GRPCClient.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				grpc_frameworks/ProtoRPC.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				grpc_frameworks/Protobuf.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				grpc_frameworks/RxLibrary.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				grpc_frameworks/absl.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				grpc_frameworks/grpc.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
-				grpc_frameworks/openssl_grpc.xcframework = (
-					CodeSignOnCopy,
-					RemoveHeadersOnCopy,
-				);
 				"its_frameworks/ItsSDK(1.1.2).xcframework" = (
 					CodeSignOnCopy,
 					RemoveHeadersOnCopy,
@@ -235,41 +97,6 @@
 			};
 			buildPhase = CE82110F26A7C17700729078 /* Embed Frameworks */;
 			membershipExceptions = (
-				extend_frameworks/FacebookSDKv17/FBAEMKit.xcframework,
-				extend_frameworks/FacebookSDKv17/FBSDKCoreKit_Basics.xcframework,
-				extend_frameworks/FacebookSDKv17/FBSDKCoreKit.xcframework,
-				extend_frameworks/FacebookSDKv17/FBSDKLoginKit.xcframework,
-				extend_frameworks/Firebase/FirebaseAnalytics/FBLPromises.xcframework,
-				extend_frameworks/Firebase/FirebaseAnalytics/FirebaseAnalytics.xcframework,
-				extend_frameworks/Firebase/FirebaseAnalytics/FirebaseCore.xcframework,
-				extend_frameworks/Firebase/FirebaseAnalytics/FirebaseCoreInternal.xcframework,
-				extend_frameworks/Firebase/FirebaseAnalytics/FirebaseInstallations.xcframework,
-				extend_frameworks/Firebase/FirebaseAnalytics/GoogleAppMeasurement.xcframework,
-				extend_frameworks/Firebase/FirebaseAnalytics/GoogleAppMeasurementIdentitySupport.xcframework,
-				extend_frameworks/Firebase/FirebaseAnalytics/GoogleUtilities.xcframework,
-				extend_frameworks/Firebase/FirebaseAnalytics/nanopb.xcframework,
-				extend_frameworks/Firebase/FirebaseCrashlytics.xcframework,
-				extend_frameworks/Firebase/FirebaseMessaging/FirebaseMessaging.xcframework,
-				extend_frameworks/Firebase/FirebaseMessaging/GoogleDataTransport.xcframework,
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseABTesting.xcframework,
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseCoreExtension.xcframework,
-				extend_frameworks/Firebase/FirebasePerformance/FirebasePerformance.xcframework,
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseRemoteConfig.xcframework,
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseRemoteConfigInterop.xcframework,
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseSessions.xcframework,
-				extend_frameworks/Firebase/FirebasePerformance/FirebaseSharedSwift.xcframework,
-				extend_frameworks/Firebase/FirebasePerformance/Promises.xcframework,
-				extend_frameworks/Firebase/GoogleSignIn/AppAuth.xcframework,
-				extend_frameworks/Firebase/GoogleSignIn/GoogleSignIn.xcframework,
-				extend_frameworks/Firebase/GoogleSignIn/GTMAppAuth.xcframework,
-				extend_frameworks/Firebase/GoogleSignIn/GTMSessionFetcher.xcframework,
-				grpc_frameworks/absl.xcframework,
-				grpc_frameworks/grpc.xcframework,
-				grpc_frameworks/GRPCClient.xcframework,
-				grpc_frameworks/openssl_grpc.xcframework,
-				grpc_frameworks/Protobuf.xcframework,
-				grpc_frameworks/ProtoRPC.xcframework,
-				grpc_frameworks/RxLibrary.xcframework,
 				"its_frameworks/ItsSDK(1.1.2).xcframework",
 				its_frameworks/MetricsReporter.xcframework,
 				its_frameworks/RSCrashReporter.xcframework,
@@ -291,9 +118,9 @@
 				CEE10E9D27E0918C00129EBC /* Accelerate.framework in Frameworks */,
 				8AB17D99239FCD6D0057AED5 /* AuthenticationServices.framework in Frameworks */,
 				8A9A52D0212D1C6D0097A25C /* MediaPlayer.framework in Frameworks */,
-				62B145712FF6736D00856158 /* GosuSDK(1.3.0).xcframework in Frameworks */,
 				8A83352A21006DDA007200B0 /* MobileCoreServices.framework in Frameworks */,
 				8A83352821006DD4007200B0 /* SystemConfiguration.framework in Frameworks */,
+				629B17A430208EFA00A384CA /* GosuSDK(1.4.0).xcframework in Frameworks */,
 				8A83352621006DCC007200B0 /* MessageUI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -398,9 +225,9 @@
 		CEEB69FD2AB3174A006AECDC /* GosuSDK */ = {
 			isa = PBXGroup;
 			children = (
-				62B145702FF6736D00856158 /* GosuSDK(1.3.0).xcframework */,
 				6213E4B22EB318EF0090228E /* SDKDataResource.bundle */,
 				6213E4312EB30CA70090228E /* third-party */,
+				629B17A230208ED300A384CA /* GosuSDK(1.4.0).xcframework */,
 			);
 			path = GosuSDK;
 			sourceTree = "<group>";
